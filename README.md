@@ -16,6 +16,8 @@ tags:
 
 한국어 존댓말 톤과 안전한 응답 스타일에 맞춰 미세 조정한 Qwen3-14B 파생 모델입니다. 소량 ORPO 데이터로 톤만 조절하고, AWQ W4A16으로 추론 비용을 줄인 것이 특징입니다.
 
+emotlink 프로젝트 용 로컬 모델로 사용하기 위해 튜닝했습니다.
+
 - **Base model**: `Qwen/Qwen3-14B`
 - **Task**: Korean chat / assistant (polite style)
 - **Method**: LoRA SFT + AWQ (W4A16)
@@ -40,6 +42,8 @@ tags:
 ---
 
 <img width="512" height="351" alt="image" src="https://github.com/user-attachments/assets/a1c88374-6fab-49bc-b213-4b03fc599fd1" />
+
+>> 쓰러가보기 : https://emotlink.com
 
 
 ## Model Download
