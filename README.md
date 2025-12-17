@@ -39,6 +39,9 @@ tags:
 
 ---
 
+<img width="512" height="351" alt="image" src="https://github.com/user-attachments/assets/a1c88374-6fab-49bc-b213-4b03fc599fd1" />
+
+
 ## Model Download
 
 - https://huggingface.co/aniris/Qwen3-14b-tunetunning_AWQ/edit/main/README.md
