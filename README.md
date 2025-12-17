@@ -38,3 +38,7 @@ tags:
   - 운영 환경에서의 비용을 고려해, 최종적으로 **AWQ W4A16 양자화로 추론 비용을 줄이되 톤 변화와 응답 품질은 유지**하는 것을 목표로 합니다.
 
 ---
+
+## Model Download
+
+- https://huggingface.co/aniris/Qwen3-14b-tunetunning_AWQ/edit/main/README.md
